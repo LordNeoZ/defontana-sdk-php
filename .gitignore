@@ -1,0 +1,8 @@
+/vendor/
+/composer.lock
+/.env
+/.phpunit.result.cache
+/coverage/
+
+# Build artifacts del generador
+/tools/endpoints.json

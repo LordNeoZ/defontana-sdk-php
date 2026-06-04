@@ -1,0 +1,37 @@
+{
+    "name": "defontana/sdk",
+    "description": "SDK PHP no oficial para el API de Defontana (ERP). Cubre Sales, Purchase, Inventory, Accounting, Order, PurchaseOrder y más.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["defontana", "erp", "sdk", "api", "chile", "facturacion-electronica", "sii"],
+    "authors": [
+        {
+            "name": "Gerson Cordero Sánchez (Neo)",
+            "email": "lord.neo.gerson@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Defontana\\Sdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Defontana\\Sdk\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
